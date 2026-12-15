@@ -1,58 +1,54 @@
-# Privacy Policy
+# privacy policy
 
-**Last updated: July 2, 2026**
+rigytoni is a discord bot: one shared pet per server, looked after by the people in it. this page says what the bot keeps about you, why, for how long, who else touches it, and how to get it removed.
 
-This Privacy Policy explains what data rigytoni (the "Bot"), operated by the rigytoni developer ("we", "us"), collects and how it is used. By using the Bot, you agree to this policy.
+## what the bot keeps
 
-## 1. Data We Collect
+- **game activity.** what you do with the pet (feeding, playing, training, gifting and so on), when you did it, and the running totals built from that: xp, scars, items, standings and your streaks. the pet's own state is kept too.
+- **names.** your discord id and your discord username, so boards and cards can show who you are. the name your server gave its pet. your server's name and member count.
+- **server set-up.** the channel the bot posts in, the roles it pings when the pet is ill, and notes and settings the server's admins or the developer set.
+- **bug reports.** what you write in a bug report, and every message you send back in that thread by dm. if you attach files, the bot keeps how many, not the files. the developer's replies are kept in the same thread.
+- **votes.** that you voted for the bot on top.gg or discordbotlist (your id and when), so the reward is paid once, and your vote in any poll the bot runs.
+- **usage records.** a log of which buttons and commands were used and when, including refusals and errors, some of it with your id on it, so the developer can see what is used and what is broken.
+- **global boards, and opting out.** some boards are shared across every server and show your stored username. you can hide yourself from those from your profile. that hides you from the global boards only: your own server's boards still show you, and the bot still keeps your data.
 
-The Bot only collects data generated through direct interaction with it (slash commands and button clicks). This includes:
+the bot does not read messages in servers. it does not read direct messages either, except a reply to your own open bug report. it never asks for your email or your real name.
 
-- **Discord identifiers**: your Discord user ID and username, the server (guild) ID, and the ID of the channel the Bot is configured to use
-- **Interaction history**: a record of actions you take with the Bot (for example: feeding, playing, training, gifting), including timestamps
-- **Game state**: experience points, leaderboard standings, training progress, in-game items and currencies, and other gameplay records tied to your user ID or the server
-- **Server configuration**: settings that server administrators configure for the Bot
+## why
 
-## 2. Data We Do Not Collect
+to run the game: the pet's state, turn order, boards, rewards, and paying a vote reward once. to answer bug reports. to see what is used and what breaks. nothing is sold, and nothing is used for advertising.
 
-The Bot does **not** collect, read, or store:
+## how long
 
-- Message content of any kind
-- Direct messages
-- Email addresses, real names, or any personal information beyond your Discord user ID and username
-- Any activity in the server outside of direct interactions with the Bot
+unless a line says otherwise, each is deleted at the next update after its time is up.
 
-## 3. How Data Is Used
+- the log of your individual actions: at least 35 days. kept longer while a litter trial that needs it is running. the totals built from it stay.
+- a bug report and its messages: at least 30 days after the last message in the thread, or after it's closed.
+- vote records: at least 24 hours. poll votes: until at least 3 days after the poll ends.
+- raw records of attacks between servers: at least 14 days.
+- the daily picture of each server: at least 30 days. a finished illness record: at least 90 days.
+- usage records are kept in detail for 90 days, then folded into monthly counts with no ids on them. this runs on its own, nightly. three kinds are not folded and stay as they are: records about a pet being reborn, about connection timing, and about minigame rounds. some of those carry your id.
+- if the bot is removed from a server, its pet, boards, items and settings are kept for 90 days in case it comes back, then deleted. this runs on its own, nightly. running totals, records of xp lost and usage records are not part of that deletion, and follow their own rules here.
+- some things have no end date in the code: your stored username, the running totals, the records of xp lost, and who voted and claimed rewards.
 
-Collected data is used solely to operate the game: tracking pet state, awarding experience, displaying leaderboards and profiles, and enforcing gameplay mechanics. Data is not used for advertising, profiling, or any purpose unrelated to the Bot's functionality.
+## who else handles it
 
-## 4. Data Sharing
+- **discord.** the bot lives on discord, so discord has what you do there under its own policy.
+- **railway.** the bot and its database run on railway, which stores the data above for us. it also keeps short-term server logs, which can include your discord id.
+- **top.gg.** when you vote there, they send us your id. we can also ask them whether your id has voted.
+- **discordbotlist.** when you vote there, they send us your id.
+- **the developer.** the developer's own admin tools read the same database.
 
-We do not sell, trade, or share your data with third parties. Data is stored in a private database hosted on Railway (our infrastructure provider) and is accessible only to the rigytoni developer. Some gameplay data (such as usernames on leaderboards and interaction records) is visible to other members of the same Discord server as part of normal Bot functionality.
+nobody else gets it.
 
-## 5. Data Retention
+## taking your data out
 
-Data is retained while the Bot is in use. If the Bot is removed from a server, that server's data is retained so that progress is preserved if the Bot is re-invited. Data is kept until a deletion request is made (see below).
+ask in the support server (link below) and we will anonymise your id. your id is replaced everywhere it is stored with a throwaway one that leads nowhere, and your stored username is cleared. the rows stay, because other keepers' turns, boards and the pet's own history are built from them, but they no longer point to you. what you wrote in a bug report stays as written, with your id taken out of it. we can't reach copies that discord or our host keep.
 
-## 6. Data Deletion
-
-- **Individual users**: You may request deletion of your personal data (your interaction history, leaderboard entries, and profile) by contacting us through the support server. We will remove your data upon request.
-- **Server owners**: A server owner may request deletion of all data associated with their server. We will verify server ownership before processing the request, and then delete all data for that server.
-
-To make a deletion request, join our support server: [https://discord.gg/sMHDCHM7wb](https://discord.gg/sMHDCHM7wb)
-
-## 7. Security
-
-Data is stored in a managed PostgreSQL database with access restricted to the rigytoni developer. While we take reasonable measures to protect stored data, no method of storage or transmission is completely secure, and we cannot guarantee absolute security.
-
-## 8. Children's Privacy
+## children's privacy
 
 The Bot is intended for users who meet Discord's minimum age requirement (13 years old, or older where required by local law). We do not knowingly collect data from anyone below that age.
 
-## 9. Changes to This Policy
+## changes and questions
 
-We may update this Privacy Policy from time to time. The "Last updated" date at the top reflects the most recent revision. Continued use of the Bot after changes take effect constitutes acceptance of the revised policy.
-
-## 10. Contact
-
-For questions about this policy or to make a data request, join our support server: [https://discord.gg/sMHDCHM7wb](https://discord.gg/sMHDCHM7wb)
+we update this page when something above changes. questions and removal requests: the support server, https://discord.gg/sMHDCHM7wb
